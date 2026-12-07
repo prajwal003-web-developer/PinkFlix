@@ -22,6 +22,12 @@
     "plugins": [
       "expo-status-bar",
       "expo-font"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "358209dc-101f-44ab-a11f-4dfabdcc592c"
+      }
+    },
+    "owner": "prajwal951575"
   }
 }
